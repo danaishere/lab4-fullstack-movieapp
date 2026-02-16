@@ -1,0 +1,9 @@
+extends common/layout
+
+block layout-content 
+  .main-content 
+    h1.page-title Lab4
+    each movie in movies 
+      div 
+        h2 #{movie.title}, #{movie.year} 
+        div #{movie.rating}
